@@ -1,8 +1,8 @@
 # First Breath
 
-[![An iris lit in gold and blue, just before the camera enters the pupil](images/eye.jpg)](https://github.com/simonmesmith/first-breath/releases/tag/v1.0.0)
+[![An iris lit in gold and blue, just before the camera enters the pupil](images/eye.jpg)](https://github.com/simonmesmith/first-breath/raw/refs/heads/films/First-Breath-Small.mp4)
 
-**[Watch or download the film](https://github.com/simonmesmith/first-breath/releases/tag/v1.0.0)** · [Small MP4 · 38 MB](https://github.com/simonmesmith/first-breath/releases/download/v1.0.0/First-Breath-Small.mp4) · [Full resolution · 227 MB](https://github.com/simonmesmith/first-breath/releases/download/v1.0.0/First-Breath.mp4)
+**[Watch First Breath](https://github.com/simonmesmith/first-breath/raw/refs/heads/films/First-Breath-Small.mp4)** · [Small MP4 · 38 MB](https://github.com/simonmesmith/first-breath/raw/refs/heads/films/First-Breath-Small.mp4) · [Full resolution · 227 MB](https://github.com/simonmesmith/first-breath/raw/refs/heads/films/First-Breath.mp4)
 
 > Before there was life… there was matter.
 
